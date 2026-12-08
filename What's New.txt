@@ -1,9 +1,7 @@
 ==What's New?==
-Zaptail's sun cost has been increased from 50 to 100. 50 sun for a fast-firing, multi-lane piercing plant is ridiculous.
+Lightning Reed's direct damage has been reverted back to 10 to differentiate it from the upcoming Zaptail. Its sun cost has been increased from 150 to compensate.
 
-Lightning Reed's direct damage has been reverted back to 10 to differentiate it from the new Zaptail. Its sun cost has been increased from 150 to compensate.
-
-Re-added Cran Jelly's ability to damage zombies with its puddle. It isn't possible to make its puddles slow zombies so it has to damage them, otherwise the puddles useless.
+Re-added Cran Jelly's ability to damage zombies with its puddle. It isn't possible to make its puddles slow zombies so it has to damage them, otherwise the puddle is useless.
 
 Added two new levels to the Electric Peashooter Epic Quest.
 
