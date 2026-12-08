@@ -1,6 +1,6 @@
 ==Level Patch Notes==
 Due to the mod's various balance changes, certain levels have been rendered impossible. The following balance changes have been made to the following levels:
-=====General=====
+===General===
 
 Last Stand Levels: Unbanned Melon-pult and Stallia.
                    Stallia costs sun and it seems ridiculous to target Melon-pult in particular.
@@ -11,8 +11,12 @@ Big Wave Beach: Removed low tide ambushes from normal levels.
 Neon Mixtape Tour: Sun no longer falls.
                    This world takes place at night. Sun shouldn't be falling.
 
-Zomboss Levels: The plant lineups of Zomboss levels have been changed. Zomboss levels only feature plants from their respective worlds (save for sun producers). Expansion Zomboss levels feature one Epic Quest plant in their 
+Zomboss Levels: The plant lineups of Zomboss levels have been changed. Zomboss levels now only feature plants from their respective worlds (save for sun producers). Expansion Zomboss levels feature one Epic Quest plant in their 
                 respective lineups. The Modern Day Zomboss levels feature one Gemium in their respective lineups.
+				
+====New Levels====
+
+Electric Peashooter Epic Quest: Four levels that reward the player with Electric Peashooter. The quest is unlocked after beating Wild West Level 29.
 
 ====Level-Specific Changes====
 
@@ -328,9 +332,6 @@ Neon Mixtape Tour Level 34: Replaced Iceberg Lettuce with Sap-fling.
 							
 Neon Mixtape Tour Level 37: Replaced Twin Sunflower with Primal Sunflower.
                             Since sun no longer falls in this world, planting Twin Sunflowers and by extension, completing this level is impossible.
-
-Neon Mixtape Tour Level 42: Added Celery Stalker, Sweet Potato, Spikerock, Hurrikale, Shrinking Violet and Intensive Carrot to the plant lineup.
-                            Removed Loquanado and Holly Knight from the plant lineup.
 							
 Jurassic Marsh 1: Primal Peashooter is no longer pre-selected.
 
@@ -382,6 +383,9 @@ Modern Day Level 9: Added Hurrikale and Hot Potato to the plant lineup.
 					The player doesn't have Thyme Warp yet. Hurrikale can deal with the Explorer Zombies and Balloon Zombies and Hot Potato can melt frozen plants without disrupting the ice plants.
 					
 Modern Day Level 11: Plants are no longer pre-selected.
+
+Modern Day Level 12: Removed plant limit.
+                     Artificially increases the level's difficulty.
 					
 Modern Day Level 14: Added Murkadamia Nut, Blover and E.M. Peach to the plant lineup.
                      Removed Garlic from the plant lineup.
@@ -400,7 +404,7 @@ Modern Day Level 32 (Pirate Seas Zombot): Added Torchwood and Cran Jelly to the 
 
 Modern Day Level 32 (Wild West Zombot): Added Blover, E.M. Peach, Power Lily, Imitater and Moon Bean to the plant lineup.
 
-Modern Day Level 32 (Far Future Zombot): Added Hypno-shroom, Scaredy-shroom, Pumpkin and Plantern to the plant lineup. Plantern is boosted in this level.
+Modern Day Level 32 (Far Future Zombot): Added Hypno-shroom, Scaredy-shroom, Pumpkin and Witch Hazel to the plant lineup.
 
 Modern Day Level 33 (Dark Ages Zombot): Added Sea-shroom, Chomper, Ghost Pepper and Missile Toe to the plant lineup.
 

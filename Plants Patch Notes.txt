@@ -154,8 +154,10 @@ Buttercup: ▼ Recharge: 10 → 20
 Pea Pod: ▲ Gains 300 health for every head.
          Losing a Pea Pod after spending so much sun to get it to full power is too punishing. This change makes it harder to lose all of your progress and gives it a niche over competitors like Gatling Pea.
 
-Lightning Reed: ▼ Damage: 10 → 5
-                In spite of its low damage, it has an incredible damage output due its fast firing speed and multi-lane targetting. Its damage has been halved so it is less reliable, especially against groups of zombies.
+Lightning Reed: ▼ Sun Cost: 125 → 175
+                ▼ Chain Damage: 10 → 5
+                In spite of its low damage, it has an incredible damage output due its fast firing speed and multi-lane targeting. Combined with its low cost, it is an incredbly spamable damage dealer. Its chain damage has been
+				halved so it is less reliable, especially against groups of zombies and the higher sun cost makes it less spamable.
 
 Melon-pult: ▼ Splash Damage (Plant Food): 250 → 20
             Melon-pult's Plant Food effect is supposed to be strong, but unreliable. With the buff to its splash damage, that unreliability no longer exists. It has been reverted back to its vanilla splash damage to restore its
@@ -173,12 +175,16 @@ Tall-nut: ▲ Can no longer be grabbed by parrots.
 Winter Melon: ▼ Recharge: 5 → 10
               ▼ Splash Damage (Plant food): 250 → 20
               Getting Winter Melons on the lawn shouldn't be as easy with Gold Bloom nerfed, but it should be slowed down a little. A slower recharge should bring it closer to side-grade territory rather than upgrade.
+			  
+Zaptail: ▼ Sun Cost 50 → 100
+         ▼ Recharge: 5 → 10
+         50 sun is too cheap for a fast-firing, multi-lane attacker, especially one that can be planted multiple times on one tile. As this plant functions as a vine, it should have a 10 second recharge to prevent it from being
+		 endlessly spammed.
 
 Cactus: ▼ Sun Cost: 175 → 275
         Too cheap for what is esentially a Bloomerang combined with a Spikeweed. Its new sun cost better reflects its power.
 
 Cran Jelly: ▼ Recharge 10 → 20
-            ▼ Puddle no longer damages zombies.
 			A bit overtuned. Its recharge is especially too short for how effective it it.
 			  
 Electric Peashooter: ▼ Sun Cost: 200 → 325
